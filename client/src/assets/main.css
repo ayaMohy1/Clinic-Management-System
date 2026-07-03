@@ -1,0 +1,12 @@
+@import './base.css';
+
+#app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: inherit;
+}
